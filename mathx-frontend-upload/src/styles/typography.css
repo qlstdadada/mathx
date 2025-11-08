@@ -1,0 +1,87 @@
+/* MathX 字体排版系统 */
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+  letter-spacing: -0.02em;
+  color: var(--color-black);
+}
+
+h1 {
+  font-size: var(--font-size-h1);
+  font-weight: var(--font-weight-bold);
+}
+
+h2 {
+  font-size: var(--font-size-h2);
+}
+
+h3 {
+  font-size: var(--font-size-h3);
+}
+
+h4 {
+  font-size: var(--font-size-h4);
+  font-weight: var(--font-weight-medium);
+}
+
+p {
+  margin: 0;
+  font-size: var(--font-size-body2);
+  line-height: var(--line-height-normal);
+  color: var(--color-gray-900);
+}
+
+.text-body1 {
+  font-size: var(--font-size-body1);
+}
+
+.text-body2 {
+  font-size: var(--font-size-body2);
+}
+
+.text-small {
+  font-size: var(--font-size-small);
+}
+
+.text-tiny {
+  font-size: var(--font-size-tiny);
+}
+
+/* 数学公式样式 */
+.math-inline {
+  font-family: var(--font-math);
+  font-size: 0.96em;
+}
+
+.math-block {
+  font-family: var(--font-math);
+  font-size: 1.125rem;
+  margin: var(--spacing-md) 0;
+  text-align: center;
+}
+
+/* 代码样式 */
+code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  background: var(--color-gray-50);
+  padding: 2px 4px;
+  border: 1px solid var(--color-gray-200);
+}
+
+pre {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-small);
+  background: var(--color-gray-50);
+  padding: var(--spacing-sm);
+  border: 1px solid var(--color-gray-200);
+  overflow-x: auto;
+}
+
+pre code {
+  background: none;
+  padding: 0;
+  border: none;
+}

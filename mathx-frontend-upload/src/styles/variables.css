@@ -1,0 +1,74 @@
+/* MathX 设计变量 - 严格遵循黑白灰配色 */
+
+:root {
+  /* 核心色彩 */
+  --color-white: #FFFFFF;
+  --color-gray-50: #F5F5F5;
+  --color-gray-200: #E0E0E0;
+  --color-gray-400: #CCCCCC;
+  --color-gray-600: #666666;
+  --color-gray-900: #1A1A1A;
+  --color-black: #000000;
+  
+  /* 功能性灰度 */
+  --color-hover: #F5F5F5;
+  --color-active: #000000;
+  --color-disabled: #CCCCCC;
+  
+  /* 字体家族 */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  --font-math: 'STIX Two Math', 'Latin Modern Math', 'Computer Modern', serif;
+  --font-mono: 'Fira Code', 'JetBrains Mono', 'Source Code Pro', monospace;
+  
+  /* 字号体系（基于8px网格）*/
+  --font-size-h1: 48px;
+  --font-size-h2: 32px;
+  --font-size-h3: 24px;
+  --font-size-h4: 20px;
+  --font-size-body1: 16px;
+  --font-size-body2: 14px;
+  --font-size-small: 12px;
+  --font-size-tiny: 10px;
+  
+  /* 字重 */
+  --font-weight-bold: 700;
+  --font-weight-semibold: 600;
+  --font-weight-medium: 500;
+  --font-weight-regular: 400;
+  
+  /* 行高 */
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.6;
+  
+  /* 间距（基于8px网格）*/
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 32px;
+  --spacing-xl: 48px;
+  --spacing-2xl: 64px;
+  
+  /* 边框 */
+  --border-width-thin: 1px;
+  --border-width-thick: 2px;
+  --border-radius: 0px; /* 直角设计 */
+  
+  /* 过渡时间（斐波那契数列）*/
+  --transition-fast: 100ms;
+  --transition-quick: 200ms;
+  --transition-normal: 300ms;
+  --transition-slow: 500ms;
+  --transition-slower: 800ms;
+  
+  /* 缓动函数 */
+  --ease-out: cubic-bezier(0.4, 0.0, 0.2, 1);
+  --ease-in: cubic-bezier(0.0, 0.0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0.0, 0.6, 1);
+  
+  /* 布局 */
+  --max-width-content: 720px;
+  --max-width-chat: 960px;
+  --max-width-page: 1200px;
+  --header-height: 64px;
+}
