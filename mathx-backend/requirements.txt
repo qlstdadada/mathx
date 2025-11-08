@@ -1,0 +1,33 @@
+# 核心框架
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+python-dotenv==1.0.0
+websockets==12.0
+
+# 大模型API
+openai==1.54.0
+anthropic==0.39.0
+
+# 数学计算工具
+sympy==1.12
+numpy==1.26.3
+scipy==1.12.0
+matplotlib==3.8.2
+
+# 优化工具
+cvxpy==1.4.2
+networkx==3.2.1
+
+# 代码执行
+jupyter-client==8.6.0
+ipykernel==6.29.0
+
+# 工具辅助
+requests==2.31.0
+aiofiles==23.2.1
+
+# 开发工具
+pytest==7.4.4
+pytest-asyncio==0.23.3
+black==24.1.1
