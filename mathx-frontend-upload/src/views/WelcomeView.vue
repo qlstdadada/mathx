@@ -40,7 +40,7 @@
 </template>
 
 <script setup lang="ts">
-import { ref, onMounted, onUnmounted } from 'vue'
+import { ref, onMounted } from 'vue'
 import MathSymbolCarousel from '@/components/welcome/MathSymbolCarousel.vue'
 import GuidanceText from '@/components/welcome/GuidanceText.vue'
 import MainInput from '@/components/welcome/MainInput.vue'
