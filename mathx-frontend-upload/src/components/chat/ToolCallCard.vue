@@ -41,9 +41,10 @@ const renderedContent = ref('')
 let renderTimer: ReturnType<typeof setTimeout> | null = null
 
 // 渲染函数
-const renderContent = () => {
+const renderContent = async () => {
   try {
-    renderedContent.value = marked.parse(props.message.content)
+    const result = await marked.parse(props.message.content)
+    renderedContent.value = result
   } catch (e) {
     console.error('Markdown解析错误:', e)
     renderedContent.value = props.message.content.replace(/\n/g, '<br>')
